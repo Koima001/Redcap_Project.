@@ -17,7 +17,8 @@ The project simulates a research data collection workflow, highlighting the use 
 
 ## Repository Structure
 
- [Redcap_instruments](Redcap_instruments/) Contains the REDCap survey instrument and data dictionary. |
+ [Redcap_instruments](Redcap_instruments/) Contains the REDCap survey instrument and data dictionary. 
+ 
  [Dataset_And_Analysis](Dataset_And_Analysis/) Contains exported datasets and supporting data analysis files. |
 
 ## Project Workflow
